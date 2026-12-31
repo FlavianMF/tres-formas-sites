@@ -1,0 +1,13 @@
+{
+  // página de links do Três Formas: arquivos estáticos em publico/, contador e QR codes em src/worker.js
+  "name": "livrinhos",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "./publico" },
+  // banco criado em 2026-12-31 na conta do canal
+  "d1_databases": [{ "binding": "BANCO", "database_name": "contagem", "database_id": "b97011b0-f99f-456b-a945-f0c07b40be84", "migrations_dir": "migracoes" }],
+  // os logs guardariam o IP de quem visita; o aviso aos pais diz que não guardamos
+  "observability": { "enabled": false }
+}

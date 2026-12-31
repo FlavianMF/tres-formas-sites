@@ -1,0 +1,11 @@
+{
+  "endereco": "https://livrinhos.canaltresformas.workers.dev",
+  "enderecoConfirmado": true,
+  "contato": "canaltresformas@gmail.com",
+  "desenhos": [
+    { "id": "foguete", "nome": "Foguete", "formas": "1 retângulo, 3 triângulos e 1 círculo", "composicao": "foguete-tres-formas", "video": null },
+    { "id": "casa", "nome": "Casa", "formas": "3 quadrados, 1 triângulo e 2 retângulos", "composicao": "casa-tres-formas", "video": null },
+    { "id": "peixe", "nome": "Peixe", "formas": "1 triângulo e 1 círculo", "composicao": "peixe-triangulo-circulo", "video": null },
+    { "id": "gato", "nome": "Gato", "formas": "3 círculos e 2 triângulos", "composicao": "gato-tres-circulos", "video": "https://www.youtube.com/shorts/W-rtR8qgDUE" }
+  ]
+}

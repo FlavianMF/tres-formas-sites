@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Três Formas: livrinhos para imprimir</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Livrinhos de desenho para imprimir, de graça. 5 páginas em A4, em preto e branco, para crianças de 5 a 10 anos.">
+<meta property="og:title" content="Livrinhos para imprimir, de graça">
+<meta property="og:description" content="5 páginas em A4, em preto e branco, para desenhar com formas simples e pintar.">
+<meta property="og:image" content="{{ENDERECO}}/img/gato.jpg">
+<meta name="theme-color" content="#cfece6">
+<link rel="icon" href="img/marca.jpg">
+<link rel="preload" href="baloo2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+<header><div class="w">
+  <p class="marca"><img src="img/marca.jpg" alt="" width="44" height="44">Três Formas</p>
+  <h1>Livrinhos para <mark>imprimir</mark>, de graça</h1>
+  <p>Escolha o desenho. São 5 páginas em A4, em preto e branco, para crianças de 5 a 10 anos.</p>
+</div></header>
+<main class="w">
+  <p class="dica" id="dica" hidden><b>O livrinho não abriu?</b> Toque no menu do aplicativo e escolha abrir no navegador. Lá, baixe de novo.</p>
+  <div class="grade">
+{{GRADE}}
+  </div>
+  <p class="uso"><b>Pode imprimir e compartilhar à vontade, em casa e na escola.</b> Só não pode vender, alterar ou publicar em outro site.</p>
+  <h2>O que vem em cada livrinho</h2>
+  <div class="paginas" tabindex="0" role="group" aria-label="As cinco páginas do livrinho do gato">
+{{PAGINAS}}
+  </div>
+</main>
+<footer><div class="w">
+  <p><b>O que contamos aqui:</b> quantas visitas a página recebe, quantas vezes cada livrinho é baixado e de qual rede veio a visita. Não usamos cookies e não guardamos quem baixou. A hospedagem recebe o endereço IP para entregar a página.</p>
+  <p>Os vídeos têm narração com voz sintética.</p>
+  <p>Dúvidas: <a href="mailto:{{CONTATO}}">{{CONTATO}}</a></p>
+</div></footer>
+<script src="pagina.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+@font-face{font-family:"Baloo 2";src:url(baloo2.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{--papel:#fdf6e3;--grafite:#3a3a3a;--ceu:#cfece6;--caixa:#ffd98f;--verde:#17695f;color-scheme:light}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--papel);color:var(--grafite);font:500 17px/1.45 "Baloo 2",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+[hidden]{display:none!important}
+h1,h2{line-height:1.1;font-weight:700;text-wrap:balance}
+h1{font-size:32px}h2{font-size:23px;margin-top:30px}.nome{font-size:20px;margin:9px 0 1px}
+a{color:var(--verde)}
+a:focus-visible,.paginas:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+.w{max-width:760px;margin:auto;padding-inline:18px}
+header{background:var(--ceu);padding-block:16px 22px}
+header h1+p{margin-top:8px}
+.marca{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;margin-bottom:14px}
+.marca img{border-radius:50%}
+mark{background:var(--caixa);color:inherit;border-radius:9px;padding:0 .28em}
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px;padding-top:20px}
+article{display:flex;flex-direction:column}
+article img{border-radius:16px;width:100%}
+article p{font-size:15px;line-height:1.25;margin-bottom:10px;min-height:2.5em}
+.baixar{display:grid;place-items:center;min-height:50px;border-radius:14px;background:var(--grafite);color:#fff;font-weight:700;font-size:18px;line-height:1.1;text-decoration:none}
+.baixar:active{background:var(--verde)}
+.video{display:grid;place-items:center;min-height:44px;font-size:16px;font-weight:600}
+.uso,.dica{border-radius:16px;padding:14px 16px;margin-top:22px;background:var(--caixa)}
+.dica{background:#fff}
+.paginas{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 18px 10px;margin-inline:-18px;scroll-padding:18px}
+figure{flex:0 0 150px;scroll-snap-align:start;font-size:15px;line-height:1.2}
+figure img{border-radius:6px;box-shadow:0 2px 9px #3a3a3a38;margin-bottom:8px;background:#fff}
+footer{font-size:15px;padding-block:26px 34px}
+footer p+p{margin-top:10px}
+footer a{display:inline-block;padding-block:8px}
+@media(min-width:640px){.grade{grid-template-columns:repeat(4,minmax(0,1fr))}h1{font-size:40px}}

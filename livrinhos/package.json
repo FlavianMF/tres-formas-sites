@@ -1,0 +1,6 @@
+{
+  "name": "pagina-de-links",
+  "private": true,
+  "scripts": { "gerar": "node gerar.cjs", "teste": "node teste.cjs" },
+  "devDependencies": { "wrangler": "4.177.0" }
+}
