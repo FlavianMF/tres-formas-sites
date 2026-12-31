@@ -38,6 +38,8 @@ npx wrangler d1 execute contagem --remote --command "SELECT dia, tipo, livrinho,
 | Comando de build | vazio |
 | Comando de deploy | `npx wrangler deploy` |
 
+Repositório ligado ao Worker em 2026-12-31. Cada envio à `main` publica.
+
 O banco `contagem` e a tabela já existem na conta do canal. Migração nova:
 `npx wrangler d1 migrations apply contagem --remote`.
 
